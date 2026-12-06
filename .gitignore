@@ -1,0 +1,6 @@
+# Keep completed application data out of the repo.
+private/
+*.local.md
+*.local.xlsx
+~$*.xlsx
+.DS_Store
